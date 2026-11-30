@@ -1,0 +1,17 @@
+# 凭据，绝对不能进仓库
+cookie.txt
+*.cookie
+
+# 浏览器登录态
+.browser-profile/
+.browser-profile-*/
+
+# 运行时产物
+__pycache__/
+*.pyc
+service.log
+sessions.json
+_make_bat.py
+*.log
+*.db
+releases/
